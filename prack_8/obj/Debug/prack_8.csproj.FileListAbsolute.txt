@@ -1,0 +1,12 @@
+C:\Users\79126\Desktop\prack_8\obj\Debug\prack_8.csproj.AssemblyReference.cache
+C:\Users\79126\Desktop\prack_8\obj\Debug\prack_8.Properties.Resources.resources
+C:\Users\79126\Desktop\prack_8\obj\Debug\prack_8.csproj.GenerateResource.cache
+C:\Users\79126\Desktop\prack_8\obj\Debug\prack_8.csproj.CoreCompileInputs.cache
+C:\Users\79126\Desktop\prack_8\bin\Debug\prack_8.exe.config
+C:\Users\79126\Desktop\prack_8\bin\Debug\prack_8.exe
+C:\Users\79126\Desktop\prack_8\bin\Debug\prack_8.pdb
+C:\Users\79126\Desktop\prack_8\obj\Debug\prack_8.exe
+C:\Users\79126\Desktop\prack_8\obj\Debug\prack_8.pdb
+C:\Users\79126\Desktop\prack_8\obj\Debug\prack_8.exe.config
+C:\Users\79126\Desktop\prack_8\obj\Debug\prack_8.GameForm.resources
+C:\Users\79126\Desktop\prack_8\obj\Debug\prack_8.Registation.resources
